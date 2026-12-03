@@ -1,0 +1,25 @@
+name: lint_cicd
+
+on: 
+  push:
+    paths: 
+       - " *.py "
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: code copy in the runner container
+        uses: actions/checkout@v4
+
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+            python-version: "3.x"
+
+      - name: install lint on the cotainer
+        run: pip install ruff
+
+      - name: check code
+        run: ruff check .
+        
