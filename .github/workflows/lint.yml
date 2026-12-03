@@ -2,8 +2,7 @@ name: lint_cicd
 
 on: 
   push:
-    paths: 
-       - " *.py "
+    paths: "*.py"
 
 jobs:
   code:
