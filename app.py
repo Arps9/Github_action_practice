@@ -1,3 +1,4 @@
+# this code for demo
 
 def calculate_average(numbers):
     total = sum(numbers)
